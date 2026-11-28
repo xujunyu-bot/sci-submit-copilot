@@ -1,0 +1,17 @@
+{
+  "id": "elsevier",
+  "name": "Elsevier (Editorial Manager)",
+  "publisher": "elsevier",
+  "portal": "elsevier",
+  "url": "https://www.editorialmanager.com/",
+  "article_type": "Research Paper",
+  "review_model": "single-blind",
+  "limits": { "abstract_words_max": 250, "title_chars_max": 200, "keywords_min": 3, "keywords_max": 6, "file_mb_max": 50 },
+  "figure": { "dpi": 300, "line_dpi": 1000, "single_mm": 90, "double_mm": 190, "format": "tif" },
+  "notes": [
+    "EM 站点按刊独立域名（editorialmanager.com/<刊名>/），必须先 --start-url 指定本刊入口并先登录。",
+    "EM 的 Item Type 下拉决定文件归类，选错会进错分类；适配器默认按角色映射，首跑用 --observe 核对。",
+    "多数刊 single-blind；双盲刊要求正文与文件属性匿名，Title Page 单独放。",
+    "部分刊强制 Highlights（3–5 条，每条 ≤85 字符）与 Graphical Abstract（531×1328 px）。"
+  ]
+}
