@@ -1,0 +1,44 @@
+{
+  "package": "C:\\Users\\xujunyu\\.dsh\\skills\\sci-submission-copilot\\demo-package",
+  "blockers": [],
+  "warns": [
+    {
+      "level": "warn",
+      "code": "role.cover_letter",
+      "message": "没有 cover_letter",
+      "hint": "多数期刊要求投稿信"
+    },
+    {
+      "level": "warn",
+      "code": "meta.abstract_short",
+      "message": "摘要 65 词，可能不完整",
+      "hint": ""
+    }
+  ],
+  "infos": [
+    {
+      "level": "info",
+      "code": "role.references",
+      "message": "没有独立 refs.bib（若参考文献已嵌在正文可忽略）",
+      "hint": ""
+    },
+    {
+      "level": "info",
+      "code": "anon.skip",
+      "message": "非双盲，跳过匿名化扫描",
+      "hint": ""
+    }
+  ],
+  "stats": {
+    "figures": [
+      {
+        "label": "Fig 1",
+        "dpi": 300,
+        "width_mm": 203.2
+      }
+    ],
+    "file_count": 2,
+    "total_mb": 0.05,
+    "abstract_words": 65
+  }
+}
