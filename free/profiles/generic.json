@@ -1,0 +1,15 @@
+{
+  "id": "generic",
+  "name": "通用基线（未匹配出版社）",
+  "publisher": "other",
+  "portal": "",
+  "url": "",
+  "article_type": "Research Article",
+  "review_model": "single-blind",
+  "limits": { "abstract_words_max": 300, "title_chars_max": 200, "keywords_min": 3, "keywords_max": 8, "file_mb_max": 50 },
+  "figure": { "dpi": 300, "line_dpi": 600, "single_mm": 85, "double_mm": 170, "format": "tif" },
+  "notes": [
+    "不知道目标刊时用这个：只做文件归位与通用格式检查。",
+    "定刊后换成 mdpi/springer/elsevier/frontiers/bmj/baishideng 之一，或直接改 submission.json 的 journal.limits。"
+  ]
+}
