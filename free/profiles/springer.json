@@ -1,0 +1,17 @@
+{
+  "id": "springer",
+  "name": "Springer Nature (Snapp)",
+  "publisher": "springer",
+  "portal": "springer",
+  "url": "https://snapp.springernature.com/",
+  "article_type": "Original Research",
+  "review_model": "single-blind",
+  "limits": { "abstract_words_max": 250, "title_chars_max": 150, "keywords_min": 3, "keywords_max": 6, "file_mb_max": 50 },
+  "figure": { "dpi": 300, "line_dpi": 600, "single_mm": 84, "double_mm": 174, "format": "tif" },
+  "notes": [
+    "Springer Nature 新投稿走 Snapp（部分老刊仍用 Editorial Manager），入口随刊不同，用 --start-url 指定。",
+    "Snapp 上传后会把文件自动归入 Manuscript / Figures / Supplementary 等类别，需逐项核对自动归类是否正确。",
+    "单盲为主；若期刊为双盲，Title Page 必须单独上传且正文匿名。",
+    "图：照片类 300 dpi，线条图 600–1200 dpi；宽度单栏 84 mm、双栏 174 mm。"
+  ]
+}
