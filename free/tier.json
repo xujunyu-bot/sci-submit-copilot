@@ -1,0 +1,17 @@
+{
+  "product": "sci-submission-copilot",
+  "tier": "free",
+  "version": "1.1.0",
+  "built": "2026-11-28T12:54:42Z",
+  "price_cny": 0,
+  "license": "buyout",
+  "portal_automation": false,
+  "features": [
+    "扫描乱文件夹并按 manuscript/title_page/cover_letter/figure/supplementary 等角色归位",
+    "图批量转 TIFF 并写入 dpi 元数据，低于 300 dpi 报警",
+    "docx 清除作者/最后修改者等身份元数据，双盲稿扫术语与章节",
+    "生成标准 submission.json（schema 校验）",
+    "40+ 项离线预检，输出 preflight.md / preflight.json",
+    "六个目标刊的命名与限额 profile（仅用于比对规格，不含任何门户操作）"
+  ]
+}
