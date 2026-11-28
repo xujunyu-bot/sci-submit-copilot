@@ -1,0 +1,17 @@
+{
+  "id": "bmj",
+  "name": "BMJ (ScholarOne)",
+  "publisher": "bmj",
+  "portal": "bmj",
+  "url": "https://mc.manuscriptcentral.com/",
+  "article_type": "Original Research",
+  "review_model": "single-blind",
+  "limits": { "abstract_words_max": 300, "title_chars_max": 150, "keywords_min": 3, "keywords_max": 10, "file_mb_max": 50 },
+  "figure": { "dpi": 300, "line_dpi": 600, "single_mm": 85, "double_mm": 170, "format": "tif" },
+  "notes": [
+    "BMJ 各刊多用 ScholarOne（mc.manuscriptcentral.com/<刊名>），入口与刊绑定，需 --start-url。",
+    "ScholarOne 分步向导：Type/Title/Abstract/Authors/Keywords/Files/Review，文件需先选 File Designation 再上传。",
+    "BMJ 旗下刊审稿模式不一（多数 single-blind，部分 open），以目标刊 Author Information 为准。",
+    "结构化摘要常见（如 Objective/Design/Setting/Participants/Results/Conclusions），字数上限按刊核对。"
+  ]
+}
