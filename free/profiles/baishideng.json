@@ -1,0 +1,16 @@
+{
+  "id": "baishideng",
+  "name": "Baishideng (World Journal)",
+  "publisher": "baishideng",
+  "portal": "baishideng",
+  "url": "https://www.wjgnet.com/",
+  "article_type": "Original Article",
+  "review_model": "single-blind",
+  "limits": { "abstract_words_max": 300, "keywords_min": 3, "keywords_max": 10, "file_mb_max": 50 },
+  "figure": { "dpi": 300, "line_dpi": 600, "single_mm": 85, "double_mm": 170, "format": "tif" },
+  "notes": [
+    "Baishideng/WJG 系投稿入口与流程逐刊差异大，标准化程度在六家里最低，适配器只做上传与 gate。",
+    "部分刊要求结构化摘要（AIM/METHODS/RESULTS/CONCLUSION）与核心 tips 框。",
+    "首跑必须 --observe 导出表单再校准选择器，不假设字段顺序。"
+  ]
+}
