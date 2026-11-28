@@ -1,0 +1,76 @@
+{
+  "project": "demo-synthetic",
+  "journal": {
+    "name": "Mock Journal of Synthetic Oncology",
+    "publisher": "other",
+    "portal": "mock",
+    "url": "http://127.0.0.1:7311/",
+    "article_type": "Research article",
+    "review_model": "single-blind",
+    "limits": {
+      "abstract_words_max": 350,
+      "title_chars_max": 200,
+      "keywords_min": 3,
+      "keywords_max": 10,
+      "figures_max": 8,
+      "file_mb_max": 50
+    }
+  },
+  "metadata": {
+    "title": "Synthetic benchmark of drug-tolerant persister states in EGFR-mutant lung adenocarcinoma",
+    "running_title": "Synthetic DTP benchmark",
+    "abstract": "Background: Drug-tolerant persister (DTP) cells underlie acquired resistance to EGFR tyrosine kinase inhibitors. Methods: We profiled 12,000 single cells from three treatment-naive and three post-progression tumors. Results: A reversible DTP program marked by KRT17 and GDF15 was enriched in post-progression samples and reverted after drug withdrawal. Conclusions: The DTP program is a candidate therapeutic vulnerability in EGFR-mutant lung adenocarcinoma.",
+    "keywords": [
+      "lung adenocarcinoma",
+      "EGFR-TKI",
+      "drug tolerance",
+      "single-cell RNA sequencing"
+    ],
+    "authors": [
+      {
+        "given": "San",
+        "family": "Zhang",
+        "email": "zhangsan@example.edu",
+        "affiliations": [
+          1
+        ],
+        "corresponding": true
+      },
+      {
+        "given": "Si",
+        "family": "Li",
+        "email": "lisi@example.edu",
+        "affiliations": [
+          1
+        ],
+        "corresponding": false
+      }
+    ],
+    "affiliations": [
+      {
+        "id": 1,
+        "name": "Example University",
+        "department": "Department of Oncology",
+        "city": "Shanghai",
+        "country": "China"
+      }
+    ],
+    "declarations": {
+      "coi": "The authors declare no competing interests.",
+      "data_availability": "Synthetic data; no accession.",
+      "ethics": "Synthetic demonstration; no human subjects."
+    }
+  },
+  "files": [
+    {
+      "path": "manuscript.docx",
+      "role": "manuscript"
+    },
+    {
+      "path": "figures/fig1.png",
+      "role": "figure",
+      "label": "Fig 1",
+      "title": "Synthetic figure"
+    }
+  ]
+}
