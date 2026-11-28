@@ -1,0 +1,60 @@
+{
+  "project": "2026-EGFR-TKI-resistance",
+  "journal": {
+    "name": "Journal of Translational Medicine",
+    "publisher": "springer",
+    "portal": "snapp",
+    "url": "https://snapp.springernature.com/",
+    "article_type": "Research article",
+    "review_model": "double-blind",
+    "limits": {
+      "abstract_words_max": 350,
+      "title_chars_max": 200,
+      "keywords_min": 3,
+      "keywords_max": 10,
+      "figures_max": 8,
+      "file_mb_max": 50
+    }
+  },
+  "metadata": {
+    "title": "Single-cell dissection of EGFR-TKI tolerance in lung adenocarcinoma reveals a reversible drug-tolerant persister state",
+    "running_title": "EGFR-TKI tolerant persisters",
+    "abstract": "Background: ... Methods: ... Results: ... Conclusions: ...",
+    "keywords": ["lung adenocarcinoma", "EGFR-TKI", "drug tolerance", "single-cell RNA sequencing"],
+    "highlights": [],
+    "authors": [
+      {
+        "given": "San", "family": "Zhang", "email": "zhangsan@example.edu",
+        "affiliations": [1], "corresponding": true, "orcid": "0000-0002-1825-0097"
+      },
+      {
+        "given": "Si", "family": "Li", "email": "lisi@example.edu",
+        "affiliations": [1, 2], "corresponding": false
+      }
+    ],
+    "affiliations": [
+      { "id": 1, "name": "Example University", "department": "Department of Oncology", "city": "Shanghai", "country": "China" },
+      { "id": 2, "name": "Example Hospital", "department": "Thoracic Surgery", "city": "Shanghai", "country": "China" }
+    ],
+    "funding": [{ "funder": "National Natural Science Foundation of China", "grant": "82000000" }],
+    "declarations": {
+      "coi": "The authors declare no competing interests.",
+      "data_availability": "Raw sequencing data are available under accession GSE000000.",
+      "ethics": "Approved by the Ethics Committee of Example Hospital (No. 2026-001)."
+    },
+    "cover_letter": {
+      "editor": "Dear Editor,",
+      "novelty": "We report a reversible drug-tolerant persister state ...",
+      "fit": "This work fits the scope of the journal because ..."
+    }
+  },
+  "files": [
+    { "path": "manuscript.docx", "role": "manuscript" },
+    { "path": "title_page.docx", "role": "title_page" },
+    { "path": "cover_letter.docx", "role": "cover_letter" },
+    { "path": "figures/Fig1.tif", "role": "figure", "label": "Fig 1", "title": "Study design" },
+    { "path": "figures/Fig2.tif", "role": "figure", "label": "Fig 2", "title": "scRNA-seq atlas" },
+    { "path": "supplementary/Supplementary_Methods.pdf", "role": "supplementary", "label": "Supplementary Methods" },
+    { "path": "refs.bib", "role": "references" }
+  ]
+}
