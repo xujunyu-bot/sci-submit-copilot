@@ -1,0 +1,17 @@
+{
+  "id": "mdpi",
+  "name": "MDPI (Susy)",
+  "publisher": "mdpi",
+  "portal": "mdpi",
+  "url": "https://susy.mdpi.com/",
+  "article_type": "Article",
+  "review_model": "single-blind",
+  "limits": { "abstract_words_max": 200, "keywords_min": 3, "keywords_max": 10, "file_mb_max": 50 },
+  "figure": { "dpi": 300, "line_dpi": 600, "single_mm": 85, "double_mm": 170, "format": "tif" },
+  "notes": [
+    "Susy 先选期刊与栏目，再进投稿向导；文件按 manuscript / figure / supplementary 分槽位上传。",
+    "MDPI 多数刊 single-blind；个别刊 double-blind，投前看 Aims & Scope 与 Instructions for Authors。",
+    "摘要一般 ≤200 words（Review 可更长），关键词 3–10。",
+    "图优先 TIFF/PDF，300 dpi 以上；单栏约 85 mm、双栏约 170 mm。"
+  ]
+}
