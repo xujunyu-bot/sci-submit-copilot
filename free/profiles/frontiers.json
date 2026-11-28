@@ -1,0 +1,17 @@
+{
+  "id": "frontiers",
+  "name": "Frontiers",
+  "publisher": "frontiers",
+  "portal": "frontiers",
+  "url": "https://www.frontiersin.org/",
+  "article_type": "Original Research",
+  "review_model": "single-blind",
+  "limits": { "abstract_words_max": 350, "keywords_min": 3, "keywords_max": 8, "file_mb_max": 50 },
+  "figure": { "dpi": 300, "line_dpi": 600, "single_mm": 85, "double_mm": 180, "format": "tif" },
+  "notes": [
+    "Frontiers 自有投稿流程，先选期刊与文章类型，再逐节填作者、摘要、文件。",
+    "摘要 ≤350 words（不同文章类型有差异），关键词 3–8。",
+    "Frontiers 默认 single-blind；作者信息在系统内填写，正文一般无需匿名。",
+    "图 300 dpi，宽度单栏 85 mm、双栏 180 mm。"
+  ]
+}
