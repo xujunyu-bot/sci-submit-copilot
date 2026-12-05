@@ -1,0 +1,58 @@
+{
+  "_comment": [
+    "期刊事实卡：这一份只记录『刊物自己写下来的规则』，以及你在哪儿看到的。",
+    "写法：官网没写的填 null，并把缺口写进 unknowns；不要拿别的文章类型的数字顶替。",
+    "建卡顺序见 docs/pre-submission-gate.md 的 Gate 0。",
+    "文件命名：profiles/factcards/<slug>.json，slug 用小写连字符（pediatric-pulmonology）。"
+  ],
+  "journal": "Journal Full Name",
+  "journal_abbrev": "J Abbrev",
+  "issn": ["0000-0000", "0000-0000"],
+  "publisher": "Publisher / Society",
+  "url": "https://link-to-author-guidelines",
+  "captured": "YYYY-MM-DD",
+  "captured_by": "谁来抓的：官网 Author Guidelines / 编辑部来信 / 门户 Info 页",
+  "evidence": [
+    "把官网原文逐字贴在这里，一句一条。转述不算证据。",
+    "例如：Reviews should be limited to 4,000 words (not including the abstract or references).",
+    "例如：The abstract should not exceed 250 words."
+  ],
+  "article_types": {
+    "Original Article": {
+      "abstract": {"style": "structured", "max_words": 250},
+      "text_max_words": 3500,
+      "refs_max": 40,
+      "display_items_max": 6
+    },
+    "Review": {
+      "abstract": {"style": "unstructured", "max_words": 250},
+      "text_max_words": 4000,
+      "refs_max": null,
+      "display_items_max": null
+    }
+  },
+  "design_to_article_type": {
+    "systematic review": "Review",
+    "meta-analysis": "Review",
+    "scoping review": "Review",
+    "narrative review": "Review",
+    "randomized controlled trial": "Original Article",
+    "cohort": "Original Article",
+    "case-control": "Original Article",
+    "cross-sectional": "Original Article",
+    "diagnostic accuracy": "Original Article",
+    "case report": "Case Report"
+  },
+  "required_declarations": [
+    "Author Contributions",
+    "Conflict of Interest",
+    "Data Availability Statement",
+    "Ethics Approval"
+  ],
+  "keywords": {"min": 3, "max": 6},
+  "title_chars_max": 200,
+  "unknowns": [
+    "官网没写的项（上限、是否强制 Highlights 等）列在这里，脚本会提 WARN 而不是替你猜"
+  ]
+}
+Add journal fact-card template for the pre-submission gate
