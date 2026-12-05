@@ -1,0 +1,69 @@
+{
+  "journal": "Pediatric Pulmonology",
+  "journal_abbrev": "Pediatr Pulmonol",
+  "issn": ["8755-6863", "1099-0496"],
+  "publisher": "Wiley Periodicals LLC",
+  "url": "https://onlinelibrary.wiley.com/page/journal/10990496/homepage/forauthors.html",
+  "captured": "2026-12-05",
+  "captured_by": "Author Guidelines (MANUSCRIPT CATEGORIES AND REQUIREMENTS) + editorial office correspondence",
+  "evidence": [
+    "We do not publish systematic review and meta-analysis as Original Article. Kindly submit under Review article type.",
+    "As per journal guidelines, we need the unstructured abstract for your \"Review\". You have provided the structured abstract in main document.",
+    "Reviews should be limited to 4,000 words, while State of the Art Articles should be limited to 5,000 words (not including the abstract or references).",
+    "The abstracts for these manuscript types should not exceed 250 words.",
+    "Original Research Articles should be limited to 3,500 words ... The abstract should not exceed 250 words, and references should be limited to forty (40).",
+    "Original Research Articles ... may include up to six tables and/or images when appropriate."
+  ],
+  "article_types": {
+    "Original Article": {
+      "abstract": {"style": "structured", "max_words": 250},
+      "text_max_words": 3500,
+      "refs_max": 40,
+      "display_items_max": 6
+    },
+    "Review": {
+      "abstract": {"style": "unstructured", "max_words": 250},
+      "text_max_words": 4000,
+      "refs_max": null,
+      "display_items_max": null
+    },
+    "State of the Art Article": {
+      "abstract": {"style": "unstructured", "max_words": 250},
+      "text_max_words": 5000,
+      "refs_max": null,
+      "display_items_max": null
+    },
+    "Clinical Curiosity": {"abstract": null, "text_max_words": null, "refs_max": null, "display_items_max": null},
+    "Letter": {"abstract": null, "text_max_words": null, "refs_max": null, "display_items_max": null},
+    "Commentary": {"abstract": null, "text_max_words": null, "refs_max": null, "display_items_max": null},
+    "Editorial": {"abstract": null, "text_max_words": null, "refs_max": null, "display_items_max": null},
+    "Image Correspondence": {"abstract": null, "text_max_words": null, "refs_max": null, "display_items_max": null},
+    "Brief Report": {"abstract": null, "text_max_words": null, "refs_max": null, "display_items_max": null}
+  },
+  "design_to_article_type": {
+    "systematic review": "Review",
+    "meta-analysis": "Review",
+    "scoping review": "Review",
+    "narrative review": "Review",
+    "randomized controlled trial": "Original Article",
+    "cohort": "Original Article",
+    "case-control": "Original Article",
+    "cross-sectional": "Original Article",
+    "diagnostic accuracy": "Original Article",
+    "case report": "Clinical Curiosity"
+  },
+  "required_declarations": [
+    "Author Contributions",
+    "Conflict of Interest",
+    "Data Availability Statement",
+    "Ethics Approval",
+    "Registration and Protocol"
+  ],
+  "keywords": {"min": 3, "max": 6},
+  "title_chars_max": 200,
+  "unknowns": [
+    "Review 的参考文献条数上限（该页只对 Original Article 写了 40 条）",
+    "Review 的表格/图片合计上限（该页只对 Original Article 写了 6 项）",
+    "是否强制 Highlights"
+  ]
+}
